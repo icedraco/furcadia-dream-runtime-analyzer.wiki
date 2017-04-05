@@ -1,8 +1,4 @@
-## PROJECT MOVED
-**Due to CodePlex closing, this project moved to GitHub: [https://github.com/icedraco/furcadia-furcadia-dream-runtime-analyzer](https://github.com/icedraco/furcadia-furcadia-dream-runtime-analyzer)**
-
-
-![](Home_0.png)
+![](images/Home_0.png)
 # Project Description
 Dream Runtime Analyzer is a tool made to help Furcadia dreamweavers test their dreams for bandwidth usage and optimize their dragonspeak performance. It allows you to see which DragonSpeak lines were transmitted the most and thus tell you which areas need to be optimized.
 
