@@ -1,10 +1,10 @@
 # Using Dream Runtime Analyzer (DRA)
 
 ## Step 1: Click the Capture button to start capturing data
-![](HOWTO_1.gif)
+![](images/HOWTO_1.gif)
 
 ## Step 2: Prepare your capture session
-![](HOWTO_2.gif)
+![](images/HOWTO_2.gif)
 
 In order to begin capturing data, you need to set up a few things. Start with the name and the password of a Furcadia character you want to use for this purpose. You can either type the name and password in the text boxes or click Load... and load this information from one of the INI files.
 
@@ -20,7 +20,7 @@ In order to get some sort of control over the character, use the _Command_ textb
 When you are done capturing data samples, click the _OK_ button in order to return to the main window, which will now contain information about the recently captured data sample.
 
 ## Step 3: Examine the results
-![](HOWTO_3.gif)
+![](images/HOWTO_3.gif)
 
 After loading (or capturing) data, your Analyzer window will display certain performance information that it gathered as well as two tables: the _"DS Frequency"_ table and the "Instruction Frequency" table. Each shows how often did it encounter either certain DragonSpeak lines or Furcadia server instructions. DragonSpeak lines you will deal with a little later.
 
@@ -37,7 +37,7 @@ As a final stage, you would want to examine the DragonSpeak file of the dream an
 
 In order to do all this, click the _Load DS_ button in the main window and load the DragonSpeak file that corresponds to the dream. This will open the DS Inspector where you should be able to locate the reported lines in your DS file: 
 
-![](HOWTO_4.gif)
+![](images/HOWTO_4.gif)
 
 The DragonSpeak Inspector window consists of two tables - the smaller one to the left, which displays the DSB line and its freqeuncy. To the right, you will see your DragonSpeak file loaded and divided into single lines. Below it, two numbers: the _"Line"_ number (location within the file) and the _"DSB Line"_ number (the line in the left table that the server gives us).
 
